@@ -1,0 +1,52 @@
+:root {
+  --bg: #e8f1ff;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: rgba(255, 255, 255, 0.92);
+  --border: rgba(255, 255, 255, 0.7);
+  --text: #10223b;
+  --muted: #556b86;
+  --primary: #2563eb;
+  --primary-soft: #60a5fa;
+  --shadow: 0 28px 80px rgba(15, 23, 42, 0.12);
+  --radius: 20px;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: light;
+  color: var(--text);
+  background: radial-gradient(circle at top left, rgba(37, 99, 235, 0.18), transparent 24%), linear-gradient(180deg, #eef5ff 0%, #f8fbff 100%);
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
